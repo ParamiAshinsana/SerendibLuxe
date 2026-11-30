@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+env/
+
+# Build / IDE
+dist/
+build/
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.idea/
+*.swp
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+appsettings.Development.json
+!appsettings.Development.json.example
+secrets/
+
+# Logs & coverage
+*.log
+logs/
+coverage/
+TestResults/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Docker
+docker/data/
